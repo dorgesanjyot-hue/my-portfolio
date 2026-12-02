@@ -9,87 +9,129 @@
 <body>
 
     <header>
-        <h1>Sanjyot Dorge</h1>
-        <p>Computer Engineering Student</p>
         <nav>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#certifications">Achievements</a>
-            <a href="#contact">Contact</a>
+            <h2 class="logo">Sanjyot.</h2>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certifications">Achievements</a>
+                <a href="#contact">Contact</a>
+            </div>
         </nav>
     </header>
 
+    <section class="hero">
+        <div class="hero-text">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Sanjyot Dorge</span></h1>
+            <h2>Computer Engineering Student</h2>
+            <p>
+                I am passionate about programming, web development
+                and exploring new technologies. I enjoy building
+                projects and learning new skills.
+            </p>
+            <a href="#projects" class="btn">View My Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="profile.jpg" alt="Sanjyot Dorge">
+        </div>
+    </section>
+
     <section id="about">
         <h2>About Me</h2>
-        <p>Hello! I am Sanjyot Dorge, a Second Year Computer Engineering student.
-        I am interested in programming, web development and learning new technologies.
-        I enjoy developing projects and improving my technical skills.</p>
+        <p>
+            Hello! I am Sanjyot Dorge, a Second Year Computer
+            Engineering student at Zeal College of Engineering
+            and Research, Pune. I am interested in software
+            development, programming and technology.
+            My goal is to improve my technical knowledge
+            and develop useful applications.
+        </p>
     </section>
 
     <section id="education">
         <h2>Education</h2>
-        <h3>B.Tech in Computer Engineering</h3>
-        <p>Zeal College of Engineering and Research, Pune</p>
-        <p>University: Savitribai Phule Pune University (SPPU)</p>
-        <p>Year: Second Year</p>
+        <div class="card">
+            <h3>B.Tech - Computer Engineering</h3>
+            <p>Zeal College of Engineering and Research, Pune</p>
+            <p>Savitribai Phule Pune University (SPPU)</p>
+            <p>Second Year</p>
+        </div>
     </section>
 
     <section id="skills">
-        <h2>My Skills</h2>
-        <ul>
-            <li>C Programming</li>
-            <li>C++ Programming</li>
-            <li>Java</li>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>MySQL</li>
-            <li>Git and GitHub</li>
-        </ul>
+        <h2>Technical Skills</h2>
+        <div class="skill-container">
+            <div class="skill">C Programming</div>
+            <div class="skill">C++</div>
+            <div class="skill">Java</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">Git & GitHub</div>
+        </div>
     </section>
 
     <section id="projects">
-        <h2>Projects</h2>
+        <h2>My Projects</h2>
 
-        <div class="project">
-            <h3>Construction Worker Management System</h3>
-            <p>A web-based system to manage worker details, attendance,
-            leave records and salary calculations.</p>
-        </div>
+        <div class="project-container">
+            <div class="card">
+                <h3>Construction Worker Management System</h3>
+                <p>
+                    A web application to manage worker details,
+                    attendance, leave records and salary calculations.
+                </p>
+                <p><b>Technologies:</b> HTML, CSS, PHP, MySQL</p>
+            </div>
 
-        <div class="project">
-            <h3>Java Programming Projects</h3>
-            <p>Programs developed using Java concepts such as arrays,
-            loops, classes and object-oriented programming.</p>
-        </div>
+            <div class="card">
+                <h3>Java Programming Projects</h3>
+                <p>
+                    Different programming applications developed
+                    using Java, arrays, loops and OOP concepts.
+                </p>
+                <p><b>Technology:</b> Java</p>
+            </div>
 
-        <div class="project">
-            <h3>Personal Portfolio Website</h3>
-            <p>A personal website to display my education, skills,
-            projects and achievements.</p>
+            <div class="card">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    A personal website to showcase my education,
+                    technical skills and projects.
+                </p>
+                <p><b>Technologies:</b> HTML, CSS, JavaScript</p>
+            </div>
         </div>
     </section>
 
     <section id="certifications">
-        <h2>Certifications / Achievements</h2>
-        <ul>
-            <li>Programming Practice</li>
-            <li>Academic Project Participation</li>
-            <li>Technical Learning Activities</li>
-        </ul>
+        <h2>Certifications & Achievements</h2>
+        <div class="card">
+            <ul>
+                <li>Add your programming certificates here.</li>
+                <li>Add technical workshop participation.</li>
+                <li>Add your coding competition achievements.</li>
+            </ul>
+        </div>
     </section>
 
     <section id="contact">
-        <h2>Contact Information</h2>
-        <p>Email: your-email@gmail.com</p>
-        <p>GitHub: <a href="https://github.com/">My GitHub Profile</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/">My LinkedIn Profile</a></p>
+        <h2>Contact Me</h2>
+        <div class="card contact-card">
+            <p>Email: <a href="mailto:YOUR_EMAIL@gmail.com">YOUR_EMAIL@gmail.com</a></p>
+            <p>GitHub: <a href="https://github.com/YOUR_USERNAME" target="_blank">Visit GitHub</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/YOUR_PROFILE/" target="_blank">Visit LinkedIn</a></p>
+        </div>
     </section>
 
     <footer>
-        <p>© 2026 Sanjyot Dorge | Personal Portfolio</p>
+        <p>© <span id="year"></span> Sanjyot Dorge | All Rights Reserved</p>
     </footer>
 
     <script src="script.js"></script>

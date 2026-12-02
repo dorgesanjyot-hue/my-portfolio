@@ -1,1 +1,2 @@
-alert("Welcome to Sanjyot Dorge's Portfolio Website!");
+document.getElementById("year").textContent =
+    new Date().getFullYear();
